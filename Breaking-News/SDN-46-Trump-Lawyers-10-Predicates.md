@@ -1,4 +1,4 @@
-# Predicate Crimes
+# Predicate Crimes 
 
 Adjudicated criminal cases resulting in guilty verdicts or guilty pleas establish legally proven baseline offenses - known as predicate crimes - that carry severe statutory, evidentiary, and strategic consequences in subsequent civil, regulatory, and criminal proceedings.
 
